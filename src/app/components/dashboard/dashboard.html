@@ -1,0 +1,23 @@
+<h2>MoveOn Sports</h2>
+
+
+<div class="container_general">
+
+    <!-- Badge del carrito -->
+    <app-card-badge [count]="cart.length" (clearCart)="clearCart()">
+    </app-card-badge>
+
+    
+
+    <!-- Lista de productos -->
+    <div class="products">
+        <app-product-card *ngFor="let product of products" [name]="product.name" [image]="product.image"
+            [price]="product.price" (addToCart)="addProductToCart($event)">
+        </app-product-card>
+    </div>
+
+  
+
+    <!-- Resumen de precios -->
+    <app-price-summary [items]="cart"></app-price-summary>
+</div>

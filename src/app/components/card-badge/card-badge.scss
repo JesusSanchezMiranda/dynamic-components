@@ -1,0 +1,38 @@
+:host {
+  display: inline-block;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.cart-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 600;
+  background: #f2b306;
+  color: white;
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 1.4rem;
+}
+
+.ri-shopping{
+  font-size: 1.1rem;
+}
+
+button{
+    margin-left: 20px;
+    border-radius: 7px;
+    background-color: rgb(241, 82, 82);
+    color: white;
+    border: none;
+    transition: all 300ms ease;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: rgb(183, 5, 5);
+}
